@@ -16,7 +16,7 @@ package com.ejemplo;
  throws ServletException, IOException {
  
  
- request.setAttribute("mensaje", "¡Hola desde el Servlet!");
+ request.setAttribute("mensaje", "¡Hola desde el Servlet! modificado desde el cliente");
  request.getRequestDispatcher("/hola.jsp").forward(request, response);
  }
  }
